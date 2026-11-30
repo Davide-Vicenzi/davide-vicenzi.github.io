@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestionale listini — Software di Davide Vicenzi</title>
+<meta name="description" content="Web app per i listini dei fornitori: caricamento di Excel e CSV con colonne diverse, regole di sconto e ricarico, ogni prezzo spiegato passo per passo.">
+
+<meta property="og:type"        content="website">
+<meta property="og:url"         content="https://davide-vicenzi.github.io/software/gestionale-listini.html">
+<meta property="og:title"       content="Gestionale listini — Software di Davide Vicenzi">
+<meta property="og:description" content="Web app per i listini dei fornitori: caricamento di Excel e CSV con colonne diverse, regole di sconto e ricarico, ogni prezzo spiegato passo per passo.">
+<meta property="og:image"       content="https://davide-vicenzi.github.io/og-image.png">
+<meta property="og:locale"      content="it_IT">
+<meta name="twitter:card"       content="summary_large_image">
+
+<link rel="icon"             type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate icon"   type="image/x-icon"  href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180"       href="/apple-touch-icon.png">
+
+<link rel="canonical" href="https://davide-vicenzi.github.io/software/gestionale-listini.html">
+<meta name="author" content="Davide Vicenzi">
+
+<meta name="theme-color" content="#0E3F35">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Vai al contenuto</a>
+
+<header class="site-header" id="site-header">
+  <div class="nav-inner">
+
+    <div class="logo-area">
+      <div class="nav-avatar is-visible" aria-hidden="true">
+        <img src="/foto-profilo.jpg" alt="Davide Vicenzi">
+      </div>
+      <a href="/" class="logo" aria-label="Torna alla home">DV<span class="logo-dot">.</span></a>
+    </div>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <a href="/">Home</a>
+      <a href="/#chi-sono">Chi sono</a>
+      <a href="/#board">Board</a>
+      <a href="/#software" class="active">Software</a>
+      <a href="/#percorso">Percorso</a>
+      <a href="/#contatti">Contatti</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="/#contatti" class="btn btn-primary btn-sm btn-nav-cta" aria-label="Contattami">Contattami</a>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Attiva tema scuro">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2.5 12h3M18.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+      </button>
+      <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<main id="main" class="hub-pagina">
+
+  <section class="page-hero">
+    <div class="section-inner">
+      <nav class="breadcrumb" aria-label="Percorso">
+        <a href="/#software">Software &amp; App</a>
+        <span aria-hidden="true">/</span>
+        <span>Gestionale listini</span>
+      </nav>
+
+      <div class="page-hero-meta">
+        <span class="status-badge status-dev">In sviluppo</span>
+      </div>
+
+      <h1>Gestionale listini</h1>
+      <p class="page-lead">Web app per gestire i listini dei fornitori: li carica così come arrivano, in Excel o CSV con colonne diverse, ricorda la mappatura di ogni fornitore, calcola costo netto e prezzo di vendita con regole scritte una volta sola e spiega ogni prezzo passo per passo. È un progetto dimostrativo: azienda, fornitori e listini sono inventati.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-outline" href="/#software">Tutti i progetti</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Il problema</h2>
+      <div class="prose">
+        <p>Un'azienda riceve ogni anno i listini di più fornitori, ognuno con colonne, nomi e formati diversi. Li copia a mano in un foglio unico e applica sconti e ricarichi con formule e macro che si rompono a ogni listino nuovo. Dopo qualche giro non si sa più quale regola ha prodotto un certo prezzo, e confrontare lo stesso articolo fra fornitori diventa un lavoro a parte.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Come funziona</h2>
+      <div class="prose">
+        <p>Il flusso della prima versione, in parte già realizzato: che cosa c'è e che cosa manca è in «Stato e prossimi sviluppi». Le schermate arriveranno con l'app più avanti.</p>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">1. Accesso con ruoli</h3>
+        <div class="prose">
+          <p>Si entra con un utente creato dall'amministratore, senza registrazione pubblica. I ruoli sono tre: amministratore, responsabile acquisti e commerciale. Il commerciale consulta listini e prezzi di vendita, ma non vede costi d'acquisto, sconti e margini.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">2. Caricamento di un listino in quattro passi</h3>
+        <div class="prose">
+          <p>Si scelgono il fornitore e il file, <code>.xlsx</code> o <code>.csv</code>. L'app propone quale colonna è il codice, quale la descrizione, quale il prezzo e così via; la mappatura confermata resta salvata per i listini successivi dello stesso fornitore. L'anteprima mostra le righe come verranno salvate e l'elenco degli errori riga per riga; alla conferma il listino nuovo sostituisce quello attivo, che resta archiviato.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">3. Pulizia dei dati</h3>
+        <div class="prose">
+          <p>Prezzi scritti in modi diversi, codici con spazi, codici EAN rovinati da Excel o con la cifra di controllo errata, unità di misura e confezioni vengono riportati a una forma sola. Un valore ambiguo non si indovina: la riga si scarta, o si importa con un avviso, e il motivo resta scritto.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">4. Categorie da classificare</h3>
+        <div class="prose">
+          <p>Le categorie scritte dal fornitore si associano una volta sola alle categorie interne. Quelle nuove finiscono in una coda «Da classificare», e l'associazione vale anche per i listini futuri.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">5. Regole di prezzo</h3>
+        <div class="prose">
+          <p>Sconti a cascata del fornitore e della riga, ricarico sul costo per categoria o per fornitore, dove vince la regola più specifica, e arrotondamento per fasce di prezzo. Il calcolo segue sempre lo stesso ordine e arrotonda una volta sola, alla fine.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">6. Prezzo spiegato, confronto ed esportazione</h3>
+        <div class="prose">
+          <p>Previsti per completare la prima versione: per ogni riga, la spiegazione dal prezzo di listino al prezzo di vendita, con la regola applicata; il confronto dello stesso prodotto fra fornitori, sul costo al pezzo e non a confezione; l'esportazione in Excel del listino di vendita, con un foglio che riporta le regole in vigore.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>In più</h2>
+      <ul class="feature-list">
+        <li>Pagina «Come si calcola» nell'app, con il metodo e gli esempi numerici.</li>
+        <li>Dati dimostrativi creati da un comando: azienda inventata, tre fornitori e tre listini con formati diversi e difetti voluti.</li>
+        <li>Tema chiaro e scuro.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Scelte tecniche</h2>
+      <ul class="feature-list">
+        <li><strong>Calcolo separato dal database:</strong> normalizzazione, sconti, scelta della regola e arrotondamento sono funzioni che non toccano il database, così si provano da sole e la stessa funzione serve al ricalcolo e alla spiegazione del prezzo.</li>
+        <li><strong>Importi in decimale esatto</strong>, mai in virgola mobile: costi intermedi a sei decimali, prezzi finali a due.</li>
+        <li><strong>Valori calcolati salvati</strong>, perché confronto, ordinamento ed esportazione di decine di migliaia di righe li chiedono al database; quando cambia una regola si ricalcolano le righe dei listini attivi.</li>
+        <li><strong>Importazione in una transazione:</strong> o si conferma tutto il listino, o niente.</li>
+        <li><strong>Permessi controllati nelle viste</strong>, non solo nell'aspetto delle pagine: i costi non devono arrivare al commerciale, nemmeno nel file Excel previsto.</li>
+        <li><strong>Test</strong> su ogni esempio di calcolo del progetto e sull'importazione dei tre listini dimostrativi.</li>
+        <li>Stack: Python, Django 5.2 LTS, SQLite in locale e PostgreSQL in produzione, openpyxl per Excel.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Stato e prossimi sviluppi</h2>
+      <div class="prose">
+        <p>In sviluppo. Al 28 novembre 2026 sono pronti l'accesso con i tre ruoli, le anagrafiche e le regole con il pannello di amministrazione, i servizi di calcolo con i loro test, la pagina «Come si calcola» e il caricamento dei listini in quattro passi, con gli errori, la sostituzione del listino e la coda «Da classificare».</p>
+        <p>Per chiudere la prima versione restano l'elenco del listino con ricerca e la spiegazione del prezzo, il confronto fra fornitori, l'esportazione in Excel, le rifiniture per il telefono e una prova con un listino da 50.000 righe. Dopo la prima versione è prevista una demo online.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <div class="page-cta">
+        <div>
+          <h2>Vuoi parlarne?</h2>
+          <p>Scrivimi per un confronto su questo strumento o su un&#x27;applicazione su misura.</p>
+        </div>
+        <a class="btn btn-primary" href="/#contatti">
+          Scrivimi
+          <svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <span>© 2026 Davide Vicenzi — Libero professionista</span>
+    <a href="#main">Torna su ↑</a>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="aee1fbe9-f34b-44ff-8fbf-5df45b9bd2ed"></script>
+</body>
+</html>
