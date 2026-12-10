@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inordine — Software di Davide Vicenzi</title>
+<meta name="description" content="App Android in sviluppo per gestire più case: pulizie, manutenzioni e scadenze come attività ricorrenti, con un riepilogo giornaliero di cosa fare.">
+
+<meta property="og:type"        content="website">
+<meta property="og:url"         content="https://davide-vicenzi.github.io/software/gestione-case.html">
+<meta property="og:title"       content="Inordine — Software di Davide Vicenzi">
+<meta property="og:description" content="App Android in sviluppo per gestire più case: pulizie, manutenzioni e scadenze come attività ricorrenti, con un riepilogo giornaliero di cosa fare.">
+<meta property="og:image"       content="https://davide-vicenzi.github.io/og-image.png">
+<meta property="og:locale"      content="it_IT">
+<meta name="twitter:card"       content="summary_large_image">
+
+<link rel="icon"             type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate icon"   type="image/x-icon"  href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180"       href="/apple-touch-icon.png">
+
+<link rel="canonical" href="https://davide-vicenzi.github.io/software/gestione-case.html">
+<meta name="author" content="Davide Vicenzi">
+
+<meta name="theme-color" content="#0E3F35">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Vai al contenuto</a>
+
+<header class="site-header" id="site-header">
+  <div class="nav-inner">
+
+    <div class="logo-area">
+      <div class="nav-avatar is-visible" aria-hidden="true">
+        <img src="/foto-profilo.jpg" alt="Davide Vicenzi">
+      </div>
+      <a href="/" class="logo" aria-label="Torna alla home">DV<span class="logo-dot">.</span></a>
+    </div>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <a href="/">Home</a>
+      <a href="/#chi-sono">Chi sono</a>
+      <a href="/#board">Board</a>
+      <a href="/#software" class="active">Software</a>
+      <a href="/#percorso">Percorso</a>
+      <a href="/#contatti">Contatti</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="/#contatti" class="btn btn-primary btn-sm btn-nav-cta" aria-label="Contattami">Contattami</a>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Attiva tema scuro">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2.5 12h3M18.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+      </button>
+      <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<main id="main" class="hub-pagina">
+
+  <section class="page-hero">
+    <div class="section-inner">
+      <nav class="breadcrumb" aria-label="Percorso">
+        <a href="/#software">Software &amp; App</a>
+        <span aria-hidden="true">/</span>
+        <span>Inordine</span>
+      </nav>
+
+      <div class="page-hero-meta">
+        <span class="status-badge status-dev">In sviluppo</span>
+      </div>
+
+      <h1>Inordine</h1>
+      <p class="page-lead">App Android per tenere in ordine una o più case: pulizie, manutenzioni e scadenze in un solo elenco di attività ricorrenti, ciascuna legata a una casa, a un ambiente o a un impianto, con lo storico di quando è stata fatta. La prima versione è pensata per una persona; l'uso in due, con i dati condivisi, arriva nella seconda.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-outline" href="/#software">Tutti i progetti</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Il problema</h2>
+      <div class="prose">
+        <p>Le scadenze della casa sono sparse. Manutenzione della caldaia, filtri dei condizionatori, polizze, contratti delle utenze, imposte e garanzie hanno ognuna un ritmo diverso e vivono nella memoria, nel calendario o in una mail. Con più case le cose da ricordare si moltiplicano, e quella vissuta meno spesso si dimentica più facilmente.</p>
+        <p>Le pulizie, quando si è in due nella stessa casa, si organizzano a voce, senza sapere che cosa è stato fatto e che cosa è rimasto indietro. Le app che esistono di solito seguono o le manutenzioni o le pulizie, e spesso la condivisione fra più persone è a pagamento.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Come funziona</h2>
+      <div class="prose">
+        <p>Il funzionamento previsto per la prima versione. Il codice non è ancora iniziato: non ci sono schermate.</p>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">1. Case, ambienti e impianti</h3>
+        <div class="prose">
+          <p>Si creano le case e i loro ambienti, in un ordine libero e partendo da modelli modificabili. Impianti e oggetti che hanno manutenzioni, come caldaia, condizionatori o scaldabagno, si registrano con marca, modello, data di installazione, garanzia e ditta di riferimento.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">2. Attività ricorrenti</h3>
+        <div class="prose">
+          <p>Pulizie, manutenzioni e scadenze sono lo stesso oggetto: un'attività con una frequenza. A intervallo, la prossima data parte da quando l'attività è stata fatta davvero; a calendario, la data resta fissa, come per il rinnovo di una polizza. Le frequenze suggerite si confermano sul libretto: la periodicità la imposta l'utente, non l'app.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">3. Segna fatto, rimanda, salta</h3>
+        <div class="prose">
+          <p>Un tocco registra l'attività come fatta, con data, nota e costo facoltativi. «Rimanda» sposta solo la prossima data, «salta» chiude il giro senza farlo. Lo storico resta per ogni attività.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">4. Da fare e riepilogo del giorno</h3>
+        <div class="prose">
+          <p>Per ogni casa la vista «Da fare» mostra ciò che è in ritardo, ciò che scade oggi e nei prossimi sette giorni, poi le scadenze lontane entro il loro preavviso. Le pulizie in ritardo si ordinano per ritardo rispetto alla loro frequenza. Una sola notifica al giorno, all'ora scelta, riassume che cosa c'è da fare.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Scelte tecniche</h2>
+      <ul class="feature-list">
+        <li><strong>Un solo motore per tre viste:</strong> pulizie, manutenzioni e scadenze condividono il modello delle attività ricorrenti, così le pulizie entrano già nella prima versione senza raddoppiare il lavoro.</li>
+        <li><strong>Date come giorno di calendario</strong>, non come istante: una scadenza resta lo stesso giorno anche con il cambio dell'ora.</li>
+        <li><strong>Modello pronto per la sincronizzazione</strong> fin dall'inizio: chiavi UUID generate dal telefono, data di modifica e cancellazione logica su ogni tabella.</li>
+        <li><strong>Sincronizzazione scritta da zero</strong>, prevista dalla seconda versione: l'app funziona senza rete e unisce le modifiche dei due telefoni quando la rete torna.</li>
+        <li><strong>Documenti come riferimento:</strong> l'app saprà dove si trova un documento nell'archivio sul PC, senza caricare file né sul telefono né su un server.</li>
+        <li>Stack: Flutter e Dart, Riverpod, Drift (SQLite) e go_router; Supabase dalla seconda versione.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Stato e prossimi sviluppi</h2>
+      <div class="prose">
+        <p>In sviluppo: il progetto è definito dal 29 novembre 2026, con le decisioni su piattaforma, sincronizzazione, documenti e interfaccia. Il 9 dicembre 2026 si è aggiunta la proposta di disegno della prima versione, da confermare prima del codice: schema dei dati, regole delle ricorrenze, attività suggerite per ambiente e per impianto, schermate e il lavoro diviso in tredici passi. Il codice parte con la prima sessione di sviluppo.</p>
+        <p>Le versioni successive previste sono l'uso in due, con account e sincronizzazione, poi le schede dei documenti e le liste di controllo per l'arrivo e la partenza da una seconda casa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <div class="page-cta">
+        <div>
+          <h2>Vuoi parlarne?</h2>
+          <p>Scrivimi per un confronto su questo strumento o su un&#x27;applicazione su misura.</p>
+        </div>
+        <a class="btn btn-primary" href="/#contatti">
+          Scrivimi
+          <svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <span>© 2026 Davide Vicenzi — Libero professionista</span>
+    <a href="#main">Torna su ↑</a>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="aee1fbe9-f34b-44ff-8fbf-5df45b9bd2ed"></script>
+</body>
+</html>
