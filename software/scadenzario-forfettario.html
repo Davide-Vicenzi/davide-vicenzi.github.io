@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scadenzario forfettario — Software di Davide Vicenzi</title>
+<meta name="description" content="App per chi è in regime forfettario: scadenze di imposta e contributi, stima degli importi, quanto accantonare per ogni incasso e soglia dei ricavi.">
+
+<meta property="og:type"        content="website">
+<meta property="og:url"         content="https://davide-vicenzi.github.io/software/scadenzario-forfettario.html">
+<meta property="og:title"       content="Scadenzario forfettario — Software di Davide Vicenzi">
+<meta property="og:description" content="App per chi è in regime forfettario: scadenze di imposta e contributi, stima degli importi, quanto accantonare per ogni incasso e soglia dei ricavi.">
+<meta property="og:image"       content="https://davide-vicenzi.github.io/og-image.png">
+<meta property="og:locale"      content="it_IT">
+<meta name="twitter:card"       content="summary_large_image">
+
+<link rel="icon"             type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate icon"   type="image/x-icon"  href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180"       href="/apple-touch-icon.png">
+
+<link rel="canonical" href="https://davide-vicenzi.github.io/software/scadenzario-forfettario.html">
+<meta name="author" content="Davide Vicenzi">
+
+<meta name="theme-color" content="#0E3F35">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Vai al contenuto</a>
+
+<header class="site-header" id="site-header">
+  <div class="nav-inner">
+
+    <div class="logo-area">
+      <div class="nav-avatar is-visible" aria-hidden="true">
+        <img src="/foto-profilo.jpg" alt="Davide Vicenzi">
+      </div>
+      <a href="/" class="logo" aria-label="Torna alla home">DV<span class="logo-dot">.</span></a>
+    </div>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <a href="/">Home</a>
+      <a href="/#chi-sono">Chi sono</a>
+      <a href="/#board">Board</a>
+      <a href="/#software" class="active">Software</a>
+      <a href="/#percorso">Percorso</a>
+      <a href="/#contatti">Contatti</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="/#contatti" class="btn btn-primary btn-sm btn-nav-cta" aria-label="Contattami">Contattami</a>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Attiva tema scuro">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2.5 12h3M18.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+      </button>
+      <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<main id="main" class="hub-pagina">
+
+  <section class="page-hero">
+    <div class="section-inner">
+      <nav class="breadcrumb" aria-label="Percorso">
+        <a href="/#software">Software &amp; App</a>
+        <span aria-hidden="true">/</span>
+        <span>Scadenzario forfettario</span>
+      </nav>
+
+      <div class="page-hero-meta">
+        <span class="status-badge status-dev">In sviluppo</span>
+      </div>
+
+      <h1>Scadenzario forfettario</h1>
+      <p class="page-lead">App per chi lavora in regime forfettario: genera il calendario dei versamenti dalle regole dell'anno, stima imposta sostitutiva e contributi dagli incassi registrati, dice quanto mettere da parte per ogni incasso e quanto si è lontani dalla soglia dei ricavi. È uno strumento di calcolo e promemoria: non è consulenza fiscale e non sostituisce la dichiarazione dei redditi.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-outline" href="/#software">Tutti i progetti</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Il problema</h2>
+      <div class="prose">
+        <p>In regime forfettario i versamenti sono pochi ma pesanti, gli importi dipendono dall'anno precedente e le date possono cambiare con una proroga. Il rischio vero non è sbagliare il calcolo: è arrivare alla scadenza senza saperlo, o senza i soldi da parte.</p>
+        <p>Succede soprattutto con il primo ciclo. Nell'anno di apertura non si versano acconti; l'anno dopo arrivano insieme il saldo del primo anno e gli acconti dell'anno in corso, cioè circa il doppio dell'imposta del primo anno.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Come funziona</h2>
+      <div class="prose">
+        <p>Il funzionamento previsto per la prima versione. Il codice è appena partito, con lo scheletro dell'app: non ci sono ancora schermate da mostrare.</p>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">1. Calendario delle scadenze</h3>
+        <div class="prose">
+          <p>Le scadenze si generano dalle regole dell'anno, non si scrivono a mano: saldo e primo acconto a giugno, secondo acconto a novembre, con lo spostamento al primo giorno lavorativo e le proroghe registrate anno per anno. Si possono esportare in un file di calendario.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">2. Incassi e stima</h3>
+        <div class="prose">
+          <p>Si registrano gli incassi con la data in cui sono arrivati, che è quella che conta, e l'app stima imposta e contributi per ogni scadenza.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">3. Accantonamento</h3>
+        <div class="prose">
+          <p>Per ogni incasso l'app calcola dalle regole la quota da mettere da parte, più un margine di prudenza scelto dall'utente, e mostra quanto manca alla prossima scadenza.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">4. Soglia dei ricavi</h3>
+        <div class="prose">
+          <p>Il controllo della soglia proietta i ricavi a fine anno e, nell'anno di apertura, riduce la soglia in proporzione al periodo di attività.</p>
+        </div>
+      </div>
+      <div class="hub-passo">
+        <h3 class="subhead">5. Stimato e pagato</h3>
+        <div class="prose">
+          <p>Per ogni scadenza si inserisce l'importo versato davvero e si vede lo scarto rispetto alla stima.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>In più</h2>
+      <ul class="feature-list">
+        <li>Contributi della Gestione Separata calcolati; per le altre casse, date e importi li inserisce l'utente.</li>
+        <li>Modalità dimostrativa, con un archivio di dati inventati.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Scelte tecniche</h2>
+      <ul class="feature-list">
+        <li><strong>Regole fiscali nei dati, non nel codice:</strong> un file per anno con date, coefficienti di redditività, aliquote, acconti e soglie, ciascuna con il riferimento alla fonte ufficiale. Le regole di un anno nuovo si aggiungono senza toccare il codice.</li>
+        <li><strong>Motore di calcolo separato</strong>, in un pacchetto senza dipendenze dall'interfaccia, con i suoi test su casi pubblicati con risultato noto.</li>
+        <li><strong>Importi in centesimi interi</strong>, mai numeri con la virgola.</li>
+        <li><strong>Acconti con il metodo storico</strong> nella prima versione.</li>
+        <li><strong>Dati in locale</strong>, fuori dal repository, in un archivio già pronto per una sincronizzazione futura.</li>
+        <li>Stack: Flutter, per Windows e poi per Android con lo stesso codice; Riverpod, Drift (SQLite) e go_router.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <h2>Stato e prossimi sviluppi</h2>
+      <div class="prose">
+        <p>In sviluppo: scopo, prima versione, regole di calcolo verificate sulle fonti e stack sono definiti dal 28 novembre 2026. Il 9 dicembre 2026 sono arrivati la proposta di disegno di dettaglio (formato delle regole per anno, motore di calcolo con uno scenario di riferimento, schema dei dati, schermate e fette di lavoro) e lo scheletro dell'app, con il motore di calcolo in un pacchetto a parte. Il piano proposto divide il lavoro in quattro fette: prima il motore di calcolo con i suoi test, poi l'archivio, le schermate e il rilascio per Windows. La prima versione si misura su un ciclo intero di versamenti, giugno e novembre 2027: gli importi stimati devono coincidere con quelli versati.</p>
+        <p>Fuori dalla prima versione restano, fra l'altro, la versione Android, le notifiche, l'importazione degli incassi dalle fatture elettroniche e la compilazione del modello F24.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tight">
+    <div class="section-inner">
+      <div class="page-cta">
+        <div>
+          <h2>Vuoi parlarne?</h2>
+          <p>Scrivimi per un confronto su questo strumento o su un&#x27;applicazione su misura.</p>
+        </div>
+        <a class="btn btn-primary" href="/#contatti">
+          Scrivimi
+          <svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <span>© 2026 Davide Vicenzi — Libero professionista</span>
+    <a href="#main">Torna su ↑</a>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="aee1fbe9-f34b-44ff-8fbf-5df45b9bd2ed"></script>
+</body>
+</html>
